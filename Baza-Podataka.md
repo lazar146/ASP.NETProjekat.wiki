@@ -1,3 +1,4 @@
 ![Screenshot 2024-09-06 145234](https://github.com/user-attachments/assets/a89a6db5-ae1a-4093-9992-69d4c680690c)
-Opis:
-test
+# Opis:
+Ova baza podataka je namenjena prodavnici telefona, i njihovoj prodaji, svaki telefon ima svoj brend, boju, neke osnovne specifikacije. Cena telefona zavisi od njegove boje pored ostalih stavki koje je odredjuju. Postoji mogućnost kupovine pomoću korpe, koja je ključna kod neke online prodavnice.U nju se mogu dodavati telefoni, prvo se pravi korpa za nekog korisnika, u korpu ide njegov id, potom se dolazi do glavne tabele gde se beleži sta je korisnik sve poručio.
+Takodje tu imamo tabele koje su namenjene praćenju dešavanja u samoj aplikaciji od beleženja svake radnje do beleženja svake greške, gde beležimo ko je uradio koju radnju, koji korisnik ako je ulogovan, ako nije takodje imamo uvid i u to.To šta korisnik moze da uradi definisano je u tabeli UserUseCases.Takodje postoji skripta za unosenje par početnih redova u bazi za svaku tabelu, što se kasnije može koristiti u svrhe testiranja ili neke druge potrebe.
