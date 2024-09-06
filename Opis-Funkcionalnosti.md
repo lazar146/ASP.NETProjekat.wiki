@@ -14,7 +14,9 @@ Baza je kreirana pristupom "code first": Ovaj pristup omogućava brzu i efikasnu
 # UseCase Log i Error Log
 Prate se sva dešavanja u aplikaciji i upisuju u bazu, moguće ih je pretražiti sa više kriterijuma i paginacijom. Takodje se prati i svaka greška vreme kada se dogodila tako da možemo lako videti i rešiti je.
 # Granulacija prava 
-Granulacija use case-ova na nivou korisnika: Detaljno definisanje prava i mogućnosti svakog korisnika, omogućavajući preciznu kontrolu pristupa.
+Detaljno definisanje prava i mogućnosti svakog korisnika.
+# Upload slike
+Za svaki model je moguce izvrsiti upload slike.
 # Slanje Email poruke
 Moguće je slati email poruku kome mi želimo, u vidu json-a popunjavamo podatke koje želimo poslati.
 # Arhitektura
