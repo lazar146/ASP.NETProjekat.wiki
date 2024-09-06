@@ -16,7 +16,7 @@ Prate se sva dešavanja u aplikaciji i upisuju u bazu, moguće ih je pretražiti
 # Granulacija prava 
 Detaljno definisanje prava i mogućnosti svakog korisnika.
 # Validacija podataka
-Za svaku tabelu je uradjena validacija podataka, da ne bi došlo do nekih problema prilikom kreiranja ili ažuriranja podataka, takođe da bi podaci bili u fomatu u kakvom mi želimo da budu.
+Za svaku tabelu je uradjena validacija podataka, da ne bi došlo do nekih problema prilikom kreiranja ili ažuriranja podataka, takođe da bi podaci bili u formatu u kakvom mi želimo da budu.
 # Upload slike
 Za svaki model je moguce izvrsiti upload slike.
 # Slanje Email poruke
